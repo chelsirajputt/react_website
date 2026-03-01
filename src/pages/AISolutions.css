@@ -1,0 +1,159 @@
+.ai-solutions {
+  padding-top: 70px;
+}
+
+.ai-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.ai-hero {
+  padding: 5rem 0 3rem;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(30, 41, 59, 0.5), transparent);
+}
+
+.ai-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #ffffff, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.ai-hero-subtitle {
+  font-size: 1.3rem;
+  color: #cbd5e1;
+}
+
+.ai-main {
+  padding: 4rem 0;
+}
+
+.ai-solution {
+  margin-bottom: 3rem;
+  padding: 2.5rem;
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 15px;
+  border-left: 4px solid #3b82f6;
+  transition: all 0.3s;
+}
+
+.ai-solution:hover {
+  transform: translateX(10px);
+  border-left-color: #8b5cf6;
+}
+
+.ai-solution h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #f1f5f9;
+}
+
+.ai-desc {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.ai-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.benefit {
+  color: #94a3b8;
+  font-size: 1rem;
+  padding: 0.5rem;
+}
+
+.ai-difference {
+  padding: 5rem 0;
+  background: rgba(30, 41, 59, 0.3);
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #f1f5f9;
+}
+
+.difference-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.diff-card {
+  padding: 2.5rem;
+  background: rgba(15, 23, 42, 0.8);
+  border-radius: 15px;
+  border: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+.diff-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #60a5fa;
+}
+
+.diff-card p {
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.ai-cta {
+  padding: 5rem 0;
+}
+
+.cta-box {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  padding: 4rem;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.cta-box h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.cta-box p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+}
+
+.btn-primary {
+  padding: 1rem 2.5rem;
+  background: white;
+  color: #3b82f6;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 768px) {
+  .ai-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .ai-benefits, .difference-grid {
+    grid-template-columns: 1fr;
+  }
+}

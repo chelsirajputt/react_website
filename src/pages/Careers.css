@@ -1,0 +1,257 @@
+.careers {
+  padding-top: 70px;
+}
+
+.careers-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.careers-hero {
+  padding: 5rem 0 3rem;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(30, 41, 59, 0.5), transparent);
+}
+
+.careers-hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #ffffff, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.careers-hero-subtitle {
+  font-size: 1.3rem;
+  color: #cbd5e1;
+}
+
+.careers-why {
+  padding: 5rem 0;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #f1f5f9;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.why-card {
+  padding: 2rem;
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 15px;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  transition: all 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+.why-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.why-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: #f1f5f9;
+}
+
+.why-card p {
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.careers-culture {
+  padding: 5rem 0;
+  background: rgba(30, 41, 59, 0.3);
+}
+
+.culture-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.culture-content > p {
+  font-size: 1.2rem;
+  color: #cbd5e1;
+  text-align: center;
+  margin-bottom: 3rem;
+  line-height: 1.7;
+}
+
+.culture-points {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.culture-point {
+  padding: 2rem;
+  background: rgba(15, 23, 42, 0.6);
+  border-radius: 12px;
+  border-left: 4px solid #3b82f6;
+}
+
+.culture-point h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  color: #f1f5f9;
+}
+
+.culture-point p {
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.careers-roles {
+  padding: 5rem 0;
+}
+
+.roles-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.role-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  background: rgba(30, 41, 59, 0.5);
+  border-radius: 12px;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  transition: all 0.3s;
+  gap: 2rem;
+}
+
+.role-item:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+  transform: translateX(5px);
+}
+
+.role-info h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #f1f5f9;
+}
+
+.role-info p {
+  color: #94a3b8;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.role-tags {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.role-tags span {
+  padding: 0.4rem 1rem;
+  background: rgba(59, 130, 246, 0.2);
+  color: #60a5fa;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.role-apply {
+  padding: 0.8rem 2rem;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.role-apply:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.4);
+}
+
+.careers-cta {
+  padding: 5rem 0;
+}
+
+.cta-box {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  padding: 4rem;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.cta-box h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.cta-box p {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+}
+
+.btn-primary {
+  padding: 1rem 2.5rem;
+  background: white;
+  color: #3b82f6;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+}
+
+@media (max-width: 1024px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .culture-points {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .careers-hero-title {
+    font-size: 2.5rem;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .role-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .role-apply {
+    width: 100%;
+    text-align: center;
+  }
+}
